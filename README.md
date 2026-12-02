@@ -202,26 +202,26 @@ For production:
 
 ## Contributors
 
-### Ayush Sen
+### [Ayush Sen](https://github.com/Ayushsen83)
 
 - Backend development and database integration
 - Object storage and deployment
 - Cryptography implementation for database data
 - Security configuration
 
-### siyakatochh
+### [siyakatochh](https://github.com/siyakatochh)
 
 - Documents and notes modules
 - Design and project logistics
 - Debouncing and optimization
 
-### Samiksha Jha
+### [Samiksha Jha](https://github.com/Samiksha409)
 
 - Home and profile modules
 - Testing and API endpoints
 - Skeleton layouts
 
-### Sumit Surana
+### [Sumit Surana](https://github.com/jain-sumit1008)
 
 - Frontend architecture
 - Landing page, login, and registration with authentication
