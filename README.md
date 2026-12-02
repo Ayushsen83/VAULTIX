@@ -209,7 +209,7 @@ For production:
 - Cryptography implementation for database data
 - Security configuration
 
-### Siya Katoch
+### siyakatochh
 
 - Documents and notes modules
 - Design and project logistics
